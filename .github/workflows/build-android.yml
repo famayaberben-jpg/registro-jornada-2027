@@ -1,3 +1,6 @@
+      - name: Accept Android SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses
+
 name: Build Android APK
 
 on:
