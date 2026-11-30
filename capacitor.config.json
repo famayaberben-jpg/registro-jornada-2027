@@ -1,0 +1,6 @@
+{
+  "appId": "com.famayaberben.registrojornada2027",
+  "appName": "Registro Jornada 2027",
+  "webDir": "web-build",
+  "server": {"androidScheme": "https"}
+}
