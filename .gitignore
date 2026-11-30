@@ -1,0 +1,6 @@
+node_modules/
+web-build/
+android/
+.env
+*.jks
+*.keystore

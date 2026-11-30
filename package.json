@@ -1,0 +1,12 @@
+{
+  "name": "registro-jornada-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación web local-first empaquetable para Android con Capacitor",
+  "scripts": {
+    "web:prepare": "node -e \"require('fs').mkdirSync('web-build',{recursive:true});require('fs').copyFileSync('index.html','web-build/index.html')\"",
+    "android:apk": "npm run web:prepare && cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {"@capacitor/android":"^6.2.1","@capacitor/core":"^6.2.1"},
+  "devDependencies": {"@capacitor/cli":"^6.2.1"}
+}
